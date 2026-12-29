@@ -1,77 +1,37 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Hi%20there,%20I%20am%20Amaan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20and%20Django%20Developer%20%7C%20AI-Assisted%20Builder&descAlignY=60&descSize=18" />
-</p>
+# Hi, I'm Aman (B Aman Ulla Khan)
 
-<p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+%2B+Django+developer;Building+AI+agents+%26+MCP+servers;Shipping+fast+with+Claude+Code;Open+to+remote+%2F+Bengaluru+roles" alt="Typing SVG" /></a>
-</p>
+**Python / Django developer · AI-assisted software development · API integrations**
 
-<p align="center">
-<a href="https://www.linkedin.com/in/amaanafikhan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:amaanafikhan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://menukar.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Menukar-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</p>
+B.E. Information Science & Engineering, JNNCE (VTU), 2025. I build and deploy software using Python, SQL, REST APIs and Claude Code, with a focus on understanding, testing and verifying the applications I ship. I completed freelance web development for a US real-estate client in 2026.
 
----
+**Open to:** Junior Python, backend, and AI application engineering roles in Bengaluru or remotely from India. Available to join immediately.
 
-### 🙋‍♂️ About me
+[Portfolio](https://aman-ulla-khan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amaanafikhan/) · [Email](mailto:amaanafikhan@gmail.com)
 
-- 🎓 B.E. in Information Science & Engineering — JNNCE, Shivamogga (VTU), 2025
-- 🐍 I work mainly in **Python & Django** — backend, APIs and databases
-- 🤖 I build with AI every day — **Claude Code, Claude API and MCP** — and I always test and fix what the AI writes
-- 🔭 Right now: building an **MCP server** that tracks my job applications from Gmail
-- 🏆 Taking part in online hackathons on Devpost
-- 💼 Open to **fresher Python / Django / AI engineer** roles — remote or Bengaluru
-- 🗣️ Hindi · Kannada · English · Urdu · Telugu
+## Featured engineering projects
 
----
-
-### 🛠️ Tech stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,django,mysql,js,html,css,git,github,linux,vscode,vercel&perline=11" />
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude%20API-191919?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-4B32C3?style=flat-square" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-6E40C9?style=flat-square" />
-</p>
-
----
-
-### 🚀 Featured projects
-
-| Project | What it does | Built with |
+| Project | Evidence | Stack |
 |---|---|---|
-| 📬 **Job Hunt MCP Server** | Reads my Gmail and tracks every job application — who replied, what needs a follow-up. Tools: `list_applications`, `get_application_detail`, `check_pending_actions` | Python · MCP SDK · Gmail API |
-| 🍽️ **[Menukar](https://github.com/Amaanafikhan/Menukar)** — [live](https://menukar.vercel.app/) | Live QR menus for small restaurants. Owner edits from a phone, diners scan and see the current menu | TypeScript · Vercel · built with Claude Code |
-| 🏥 **[Clinic Site](https://github.com/Amaanafikhan/clinic-site)** — [live](https://clinic-site-sigma.vercel.app/) | Website template for clinics and doctors | JavaScript · Vercel |
-| 💇 **[Lumine Salon](https://github.com/Amaanafikhan/lumine-salon)** — [live](https://lumine-salon.vercel.app/) | Website for a beauty salon | HTML · CSS · Vercel |
-| 🩺 **Sanjeevini Bot** | Final-year project — a health chatbot. I built and trained the symptom → disease prediction part | Python · ML |
-| 🚗 **Car Showroom DBMS** | Car showroom management system | Django · MySQL |
+| [Gmail Job Tracker MCP](https://github.com/Amaanafikhan/gmail-job-tracker-mcp) | Seven MCP tools for tracking applications, replies and follow-ups; read-only Gmail OAuth, SQLite and a runnable demo inbox. | Python, MCP SDK, Gmail API, pytest |
+| [Menukar](https://github.com/Amaanafikhan/Menukar) · [Live menu](https://menukar.vercel.app) | QR menu SaaS with an owner dashboard, menu availability, ownership checks and password reset. The current backend uses Neon PostgreSQL. | Next.js, TypeScript, PostgreSQL, Vercel, Claude Code |
+| [AI Daily Nudge](https://github.com/Amaanafikhan/ai-daily-nudge) | Daily learning emails with 50 rotating topics, persistent history and a fallback when AI generation fails. | Python, Gemini API, GitHub Actions |
+| [Django Signals Demo](https://github.com/Amaanafikhan/accuknox_assignment) | Runnable examples of signals, thread behavior, database transactions and a Python iterable class. | Python, Django |
+| [Steganography Tool](https://github.com/Amaanafikhan/steganography-python) | Python desktop image steganography project. | Python |
 
----
+### Additional projects
 
-### 📊 GitHub stats
+- **Agent Breaker Lab:** AI-agent evaluation platform comparing agent versions and testing outputs and tool actions over repeatable scenarios. Project details available on request.
+- **Car Showroom Management System:** Django and MySQL application for managing sales, orders and employee records.
+- **Sanjeevini Bot:** final-year health information chatbot team project, associated paper published in IJCRT (January 2025).
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Amaanafikhan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-</p>
+## Technical skills
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Amaanafikhan&theme=tokyonight&hide_border=true" />
-</p>
+- **Core:** Python, Django, SQL, MySQL, REST APIs, HTML, CSS
+- **Project experience:** PostgreSQL, SQLite, FastAPI, MCP, OAuth 2.0, GitHub Actions, pytest
+- **AI-assisted development:** Claude Code, AI API integrations, testing and reviewing generated code
+- **Tools:** Git, GitHub, Linux, Vercel, n8n
 
----
+## Other deployed work
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Amaanafikhan&color=blue&style=flat-square&label=Profile+views" />
-</p>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
-</p>
+- [Clinic website](https://github.com/Amaanafikhan/clinic-site) · [Live](https://clinic-site-sigma.vercel.app/)
+- [Lumine Salon](https://github.com/Amaanafikhan/lumine-salon) · [Live](https://lumine-salon.vercel.app/)
